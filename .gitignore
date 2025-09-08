@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+
+# Streamlit cache
+.streamlit/
